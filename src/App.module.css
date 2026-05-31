@@ -1,0 +1,23 @@
+.nav {
+  margin: 28px auto;
+  padding: 8px;
+  display: inline-flex;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  border-radius: 999px;
+  box-shadow: 0 8px 24px rgba(90, 75, 189, 0.18);
+}
+
+.nav a {
+  padding: 10px 22px;
+  border-radius: 999px;
+  color: #5a4bbd;
+  font-weight: 600;
+  font-size: 16px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.nav a:hover {
+  background: #efe9ff;
+}

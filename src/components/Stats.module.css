@@ -1,0 +1,45 @@
+.page {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  box-shadow: 0 12px 32px rgba(90, 75, 189, 0.18);
+  padding: 24px 32px;
+  min-width: 300px;
+}
+
+.card h2 {
+  margin-top: 0;
+  color: #3a3357;
+  font-weight: 600;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  text-align: left;
+}
+
+.list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(120, 110, 180, 0.15);
+  font-size: 17px;
+}
+
+.list li:last-child {
+  border-bottom: none;
+}
+
+.value {
+  font-weight: 700;
+  color: #6b4bd6;
+}
